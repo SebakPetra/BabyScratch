@@ -13,8 +13,8 @@ export const TEXT = {
     titleAccent: 'óriási szeretet.',
     introduction: 'Kíváncsi vagy, mekkora most a babánk?',
     cardLabel: 'A BABÁNK MOST KÖRÜLBELÜL',
-    comparison: 'Egy túrórudi méretű',
-    illustrationAlt: 'Pöttyös Túró Rudi natúr, pöttyös csomagolásban',
+    comparison: 'Egy alma méretű',
+    illustrationAlt: 'Piros alma',
     footer: 'Már most nagyon szeretünk!',
   },
   errors: {

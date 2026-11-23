@@ -1,6 +1,5 @@
 import { Component } from 'react';
 import { SYMBOLS, TEXT } from '../../constants/text';
-import turorudi from '../assets/turorudi.png';
 import { Eyebrow } from '../components/Eyebrow';
 import './BabySizePage.css';
 
@@ -15,7 +14,7 @@ export class BabySizePage extends Component {
         <p className="baby-size-intro">{TEXT.babySize.introduction}</p>
         <div className="size-card">
           <span className="size-card-label">{TEXT.babySize.cardLabel}</span>
-          <img className="size-illustration" src={turorudi} alt={TEXT.babySize.illustrationAlt} />
+          <span className="size-illustration" role="img" aria-label={TEXT.babySize.illustrationAlt}>🍎</span>
           <h2>{TEXT.babySize.comparison}</h2>
         </div>
         <p className="baby-size-footer">

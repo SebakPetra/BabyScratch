@@ -22,7 +22,7 @@
   box-shadow: 0 20px 55px rgba(111,84,91,.08);
 }
 .size-card-label { color: #b49b9e; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; }
-.size-illustration { display: block; width: min(100%, 200px); margin: 15px auto 4px; }
+.size-illustration { display: block; margin: 15px auto 4px; font-size: 130px; line-height: 1.2; }
 .size-card h2 { margin: 0; color: #68565c; font: 400 30px Georgia, serif; }
 .baby-size-footer { margin: 25px 0 0; color: #ac9da0; font-size: 12px; }
 .baby-size-footer span { color: #d5a2ad; font-size: 18px; vertical-align: middle; }
@@ -32,5 +32,5 @@
   .baby-size h1 { letter-spacing: -1.5px; }
   .baby-size-intro { font-size: 14px; }
   .size-card { margin-top: 27px; padding: 24px 18px; }
-  .size-illustration { width: min(100%, 175px); }
+  .size-illustration { font-size: 115px; }
 }
