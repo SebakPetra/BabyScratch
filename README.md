@@ -26,4 +26,6 @@ Az útvonal a `vite.config.ts` fájlban a `BabyScratch` repositorynévre van be�
 - `src/presentation/components`: az újrafelhasználható osztálykomponensek.
 - `src/presentation/assets`: a felhasznált SVG-rajzok.
 
-A korábbi kaparós játék a helyi `baby-scratch` branchben található. A branch nincs automatikusan feltöltve; a nyilvános repository és a korábbi közzétételek nem biztosítanak titoktartást.
+A korábbi kaparós játék külön alkalmazásként a `babyscratch` mappában található, a `baby-scratch` branchből átvett változatban. A főoldal nem hivatkozik rá; közzététel után a https://sebakpetra.github.io/BabyScratch/babyscratch/ címen érhető el. A branch későbbi módosításai nem kerülnek át automatikusan.
+
+Az aloldal nyilvános, nem jelszóval védett; a cím ismerete hozzáférést ad, és a nyilvános forráskód sem biztosít titoktartást. A keresőknek `noindex` jelzést ad, de ez nem jelent biztonsági védelmet. A játék jelenlegi eredménye rögzített, és a böngészőben található.
