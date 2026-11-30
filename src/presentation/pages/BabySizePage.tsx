@@ -14,7 +14,7 @@ export class BabySizePage extends Component {
         <p className="baby-size-intro">{TEXT.babySize.introduction}</p>
         <div className="size-card">
           <span className="size-card-label">{TEXT.babySize.cardLabel}</span>
-          <span className="size-illustration" role="img" aria-label={TEXT.babySize.illustrationAlt}>🍎</span>
+          <span className="size-illustration" role="img" aria-label={TEXT.babySize.illustrationAlt}>🥑</span>
           <h2>{TEXT.babySize.comparison}</h2>
         </div>
         <p className="baby-size-footer">

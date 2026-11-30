@@ -8,11 +8,11 @@ describe('the temporary baby size page', () => {
 
     expect(page).toContain('BabyDiary');
     expect(page).not.toContain('BabyScratch');
-    expect(page).toContain('Egy alma méretű');
+    expect(page).toContain('Egy avokádó méretű');
     expect(page).not.toContain('size-badge');
     expect(page).not.toMatch(/\d+\s*cm/);
-    expect(page).toContain('aria-label="Piros alma"');
-    expect(page).toContain('🍎');
+    expect(page).toContain('aria-label="Avokádó"');
+    expect(page).toContain('🥑');
     expect(page).not.toContain('Szerinted ki érkezik?');
     expect(page).not.toContain('<canvas');
   });
